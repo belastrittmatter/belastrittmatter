@@ -11,7 +11,7 @@ const WIDTH = 880;
 const OUT = 'profile';
 
 // One signal colour on a dark ground.
-const colour = { void: '#131312', surface: '#1c1b1a', ink: '#eeece8', quiet: '#a5a29c', rule: '#2e2d2b', signal: '#ffa040', dotDim: '#2f2e2b', dotMid: '#8c8984' };
+const colour = { void: '#0a0a09', surface: '#151412', ink: '#f2efe8', quiet: '#a39d91', rule: '#2a2723', signal: '#ffa040', dotDim: '#2b2925', dotMid: '#8c867b' };
 const config = readConfig('profile.config.json');
 const DIR = '.';
 const backdrop = config.header;

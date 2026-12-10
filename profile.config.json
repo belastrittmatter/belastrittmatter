@@ -1,0 +1,18 @@
+{
+  "username": "belastrittmatter",
+  "header": "frauenkirche",
+  "profile": {
+    "name": "Bela Strittmatter",
+    "intro": "Developer in Munich, building products and the agent-driven tools behind them."
+  },
+  "featured": [
+    "belastrittmatter/Framely",
+    "belastrittmatter/Scylla",
+    "belastrittmatter/Factory-Bench",
+    "belastrittmatter/Drover"
+  ],
+  "links": [],
+  "finished": [
+    "belastrittmatter/Framely"
+  ]
+}
